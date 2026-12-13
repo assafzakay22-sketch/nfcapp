@@ -25,8 +25,8 @@ android {
 }
 
 dependencies {
-    implementation("com.stripe:stripeterminal-taptopay:3.7.1")
-    implementation("com.stripe:stripeterminal-core:3.7.1")
+    implementation("com.stripe:stripeterminal-taptopay:4.0.0")
+    implementation("com.stripe:stripeterminal-core:4.0.0")
     implementation("com.squareup.okhttp3:okhttp:4.12.0")
     implementation("androidx.appcompat:appcompat:1.7.0")
     coreLibraryDesugaring("com.android.tools:desugar_jdk_libs:2.0.4")
